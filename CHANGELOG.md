@@ -2,6 +2,16 @@
 
 All notable changes to AutopilotSnap. Generated on every push to `main` by `scripts/release.mjs`.
 
+## [2026.12.03.1] - 2026-12-03
+
+### Features
+
+- Add self-hosted Umami analytics
+
+### Documentation
+
+- Mention self-hosted Umami in privacy texts
+
 ## [2026.10.22.2] - 2026-10-22
 
 ### Changes
