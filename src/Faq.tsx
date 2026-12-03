@@ -13,7 +13,7 @@ const FAQ: Array<{ q: string; a: React.ReactNode }> = [
   },
   {
     q: "Where does my data go?",
-    a: "Nowhere. The QR code is decoded in your browser, the CSV is created in your browser, and nothing is uploaded to AutopilotSnap or any other server. There is no backend, no analytics and no cookies. The only thing stored in your browser is your light/dark choice. Device data lives in memory only and disappears when you reload the page or tap “Start over”.",
+    a: "Nowhere. The QR code is decoded in your browser, the CSV is created in your browser, and nothing is uploaded to AutopilotSnap or any other server. There is no backend and no cookies. To count visits we use Umami, self-hosted in Switzerland: it sees which page was opened, never your QR code or device data, sets no cookies, builds no personal profiles and does not store your IP address. The only thing stored in your browser is your light/dark choice. Device data lives in memory only and disappears when you reload the page or tap “Start over”.",
   },
   {
     q: "How does the email work? Is the CSV attached automatically?",

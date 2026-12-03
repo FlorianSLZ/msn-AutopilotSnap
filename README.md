@@ -43,7 +43,8 @@ More answers are on the FAQ page inside the app.
 ## Privacy
 
 - Everything happens in your browser: the QR code is decoded, the CSV is created, and nothing is uploaded to AutopilotSnap or anyone else.
-- No backend, no accounts, no analytics, no telemetry, no cookies.
+- No backend, no accounts, no telemetry, no cookies.
+- Page views are counted anonymously with self-hosted Umami (Switzerland, no cookies, no personal profiles, IP address not stored). It never sees QR codes or device data.
 - Camera images and uploaded pictures never leave your device.
 - Device data is kept in memory only and is gone when you reload the page or tap **Start over**.
 - Your browser stores only your light/dark choice.
