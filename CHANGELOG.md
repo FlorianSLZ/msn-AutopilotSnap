@@ -2,6 +2,12 @@
 
 All notable changes to AutopilotSnap. Generated on every push to `main` by `scripts/release.mjs`.
 
+## [2026.12.09.1] - 2026-12-09
+
+### Changes
+
+- Style: tint text selection in msnugget CI green
+
 ## [2026.12.03.1] - 2026-12-03
 
 ### Features
