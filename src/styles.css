@@ -169,3 +169,9 @@ main { flex: 1; }
 
 .seo-fallback { max-width: 42rem; margin: 0 auto; padding: 2rem 1rem; font-family: system-ui, sans-serif; }
 .app-version { font-size: 11px; opacity: 0.7; font-variant-numeric: tabular-nums; }
+
+/* Text selection in msnugget CI green instead of the browser default blue. */
+::selection {
+  background: var(--primary);
+  color: var(--on-primary);
+}
